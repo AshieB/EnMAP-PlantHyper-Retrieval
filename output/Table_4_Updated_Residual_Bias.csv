@@ -1,0 +1,3 @@
+Trait,n,MAE,Mean bias,Main residual pattern
+LAI,150,0.30 m² m⁻²,+0.03,Underestimation at high density; slight overestimation for sparse vegetation
+Cm,150,0.0040 g cm⁻²,-0.0005,Possible interaction with canopy scattering in short-wave infrared

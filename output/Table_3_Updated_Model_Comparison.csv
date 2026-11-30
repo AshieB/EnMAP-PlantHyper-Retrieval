@@ -1,0 +1,7 @@
+Model,Trait,n,R2,RMSE,RRMSE (%),MAE,Mean Bias
+Support Vector Regression,LAI,150,0.9199,0.37 m² m⁻²,20.7,0.27 m² m⁻²,-0.02
+Support Vector Regression,Cm,150,0.1916,0.0043 g cm⁻²,35.5,0.0031 g cm⁻²,-0.0005
+Random Forest Regression,LAI,150,0.8652,0.48 m² m⁻²,26.8,0.35 m² m⁻²,-0.01
+Random Forest Regression,Cm,150,0.3278,0.0039 g cm⁻²,32.4,0.0028 g cm⁻²,+0.0000
+PlantHyper MLP,LAI,150,0.8995,0.41 m² m⁻²,23.2,0.30 m² m⁻²,+0.03
+PlantHyper MLP,Cm,150,-0.3275,0.0055 g cm⁻²,45.5,0.0040 g cm⁻²,-0.0005
